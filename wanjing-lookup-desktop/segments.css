@@ -1,0 +1,31 @@
+.lookup-segment-tools {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: .3rem .65rem;
+  padding: .4rem .65rem;
+  color: #ece5cd;
+  background: #172938;
+  border-bottom: 1px solid #59687a;
+  font-size: .86rem;
+}
+.lookup-segment-pages {
+  display: flex;
+  align-items: center;
+  gap: .55rem;
+  font-variant-numeric: tabular-nums;
+}
+.lookup-segment-tools button {
+  min-width: 2.15rem;
+  min-height: 2.15rem;
+  padding: 0 .5rem;
+  border: 1px solid #6e7f8f;
+  border-radius: .25rem;
+  color: inherit;
+  background: #213445;
+  cursor: pointer;
+}
+.lookup-segment-pages button { font-size: 1.35rem; line-height: 1; }
+.lookup-segment-tools button:not(:disabled):hover { border-color: #ead29a; }
+.lookup-segment-tools button:disabled { opacity: .5; cursor: default; }

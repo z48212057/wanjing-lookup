@@ -1,0 +1,26 @@
+{
+  "name": "wanjing-lookup-source",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "demo:assets": "python scripts/demo-assets.py",
+    "build:windows": "node wanjing-lookup-desktop/package.mjs",
+    "build:installer": "node wanjing-lookup-desktop/build-installer.mjs",
+    "build:android-web": "node wanjing-lookup-android/build-web.mjs tmp/demo tmp/android-web tmp/android-web-audit.json",
+    "test:windows": "node wanjing-lookup-desktop/smoke.mjs releases/wanjing-lookup-desktop-v1.1.0/WanjingLookup-win32-x64/WanjingLookup.exe",
+    "test:android-web": "node wanjing-lookup-android/touch-smoke.mjs tmp/android-web"
+  },
+  "engines": { "node": ">=22.12.0" },
+  "dependencies": {
+    "pdfjs-dist": "4.10.38",
+    "react": "19.2.8",
+    "react-dom": "19.2.8"
+  },
+  "devDependencies": {
+    "@electron/packager": "19.1.1",
+    "@napi-rs/canvas": "0.1.100",
+    "electron": "41.10.7",
+    "playwright": "1.62.1",
+    "vite": "7.3.6"
+  }
+}

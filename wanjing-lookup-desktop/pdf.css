@@ -1,0 +1,12 @@
+:root { color-scheme: dark; font-family: "Microsoft YaHei", sans-serif; background: #101c2a; color: #f6e6c8; }
+body { margin: 0; }
+header { position: sticky; top: 0; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; padding: 12px 20px; background: #142431; border-bottom: 1px solid #8c6548; }
+h1 { margin: 0; font-size: 17px; overflow-wrap: anywhere; }
+nav { display: flex; align-items: center; gap: 12px; }
+nav span { min-width: 66px; text-align: center; font-variant-numeric: tabular-nums; }
+button { width: 38px; height: 38px; border: 1px solid #8c6548; border-radius: 4px; color: inherit; font-size: 25px; background: #2a3a40; cursor: pointer; }
+button:hover:not(:disabled) { background: #3c534f; }
+button:disabled { opacity: .45; cursor: default; }
+.lookup-pdf-preview { padding: 16px; }
+canvas { width: min(100%, 980px); height: auto; margin-inline: auto; }
+canvas:not([hidden]) { display: block; }

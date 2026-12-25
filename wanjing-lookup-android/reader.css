@@ -1,0 +1,8 @@
+header { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; padding: 4px 12px; }
+header button, .reader-back { display: grid; place-items: center; width: 44px; height: 44px; }
+.reader-back { color: #f1c88b; font-size: 30px; text-decoration: none; }
+nav { gap: 5px; }
+nav span { min-width: 54px; }
+.lookup-pdf-preview { display: grid; justify-items: center; padding: .5rem; }
+.lookup-page-image { max-width: 100%; height: auto; }
+.lookup-pdf-retry { color: inherit; background: #273341; border: 1px solid #8a7757; min-height: 44px; padding: 0 .65rem; }

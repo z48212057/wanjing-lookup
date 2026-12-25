@@ -1,0 +1,8 @@
+{
+  "name": "wanjing-lookup-source",
+  "productName": "万境奇旅查阅台（源码版）",
+  "version": "1.1.0",
+  "description": "《万境奇旅》故事书与地图牌离线查阅台",
+  "private": true,
+  "main": "main.cjs"
+}
